@@ -1,0 +1,30 @@
+# Xcode
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+DerivedData/
+build/
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Data files (contain personal financial data)
+MacBank/transacties.xlsx
+MacBank/mutaties.csv
+MacBank/mutaties.xlsx
+MacBank/test_zip.xlsx
+tblConversie.xlsx
+
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Python virtualenv
+MacBank/venv/
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# CocoaPods
+Pods/
